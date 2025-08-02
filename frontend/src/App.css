@@ -1,0 +1,336 @@
+/* Home Page Full Background */
+.home-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #e0e7ff 60%, #b2f7ef 100%);
+  padding-bottom: 3rem;
+  position: relative;
+}
+
+/* Help Section */
+.help-section {
+  background: #fffbe7;
+  border-left: 6px solid #f6ad55;
+  margin: 1.5rem auto 1.5rem auto;
+  max-width: 500px;
+  padding: 1.2rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(246,173,85,0.08);
+}
+.help-section h3 {
+  color: #b7791f;
+  margin-bottom: 0.7rem;
+}
+.help-section ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.help-section li {
+  margin-bottom: 0.5rem;
+  color: #6b4f1d;
+}
+.help-section a {
+  color: #f6ad55;
+  text-decoration: underline;
+}
+.help-section a:hover {
+  color: #b7791f;
+}
+
+/* Lateral Section */
+.lateral-section {
+  background: #e6fffa;
+  border-right: 6px solid #38b2ac;
+  margin: 1.5rem auto 1.5rem auto;
+  max-width: 500px;
+  padding: 1.2rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(56,178,172,0.08);
+}
+.lateral-section h3 {
+  color: #285e61;
+  margin-bottom: 0.7rem;
+}
+.lateral-section ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.lateral-section li {
+  margin-bottom: 0.5rem;
+  color: #234e52;
+}
+.lateral-section a {
+  color: #38b2ac;
+  text-decoration: underline;
+}
+.lateral-section a:hover {
+  color: #234e52;
+}
+
+/* Carousel Section */
+.carousel-section {
+  margin: 2.5rem auto 1.5rem auto;
+  max-width: 900px;
+  text-align: center;
+}
+.carousel-section h3 {
+  color: #2b6cb0;
+  margin-bottom: 1.2rem;
+}
+.carousel {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.carousel-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(44,62,80,0.10);
+  padding: 1.2rem 1.5rem;
+  min-width: 160px;
+  max-width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #2b6cb0;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.carousel-card:hover {
+  box-shadow: 0 4px 24px rgba(44,62,80,0.18);
+  transform: translateY(-4px) scale(1.04);
+}
+.carousel-card img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 0.7rem;
+}
+.carousel-card span {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #2b6cb0;
+}
+
+/* Footer */
+.footer {
+  margin-top: 3rem;
+  padding: 1.2rem 0;
+  background: #2d3748;
+  color: #fff;
+  text-align: center;
+  font-size: 1rem;
+  border-radius: 10px 10px 0 0;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+}
+
+/* Home Intro Section */
+.home-intro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  padding: 2.5rem 0 1.5rem 0;
+}
+.home-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  border: 4px solid #3182ce;
+  background: #fff;
+}
+.home-intro-text h1 {
+  font-size: 2.2rem;
+  color: #2b6cb0;
+  margin-bottom: 0.7rem;
+}
+.home-intro-text p {
+  font-size: 1.15rem;
+  color: #4a5568;
+  margin: 0;
+}
+
+/* Tutorial Banner */
+.tutorial-banner {
+  background: #3182ce;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-align: center;
+  padding: 0.7rem 0;
+  margin: 0 auto 2rem auto;
+  border-radius: 8px;
+  max-width: 500px;
+  box-shadow: 0 2px 8px rgba(49,130,206,0.10);
+}
+.tutorial-banner a {
+  color: #ffe082;
+  text-decoration: underline;
+  font-weight: 600;
+  margin-left: 0.5rem;
+}
+.tutorial-banner a:hover {
+  color: #fff;
+}
+/* Card Grid for Home */
+.card-grid {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+/* Card Link */
+.card-link {
+  display: inline-block;
+  margin-top: 1.2rem;
+  padding: 0.5rem 1.2rem;
+  background: #3182ce;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 2px 8px rgba(49,130,206,0.08);
+}
+.card-link:hover {
+  background: #2b6cb0;
+  color: #e2e8f0;
+}
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2d3748;
+  color: #fff;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.navbar-links a {
+  color: #fff;
+  margin-right: 1.5rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.navbar-links a:hover {
+  color: #63b3ed;
+}
+.logout-btn {
+  background: #e53e3e;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.logout-btn:hover {
+  background: #c53030;
+}
+
+/* Home and Login Containers */
+.home-container, .login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background: #f7fafc;
+}
+
+/* Card Styles */
+.home-card, .login-card {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  min-width: 320px;
+  text-align: center;
+}
+.home-card h2, .login-card h2 {
+  margin-bottom: 1.5rem;
+  color: #2b6cb0;
+}
+.home-card p, .login-card p {
+  margin-top: 1.2rem;
+  color: #4a5568;
+}
+
+/* Form Styles */
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.login-card input {
+  padding: 0.7rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+.login-card input:focus {
+  border: 1.5px solid #3182ce;
+}
+.login-card button {
+  background: #3182ce;
+  color: #fff;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.login-card button:hover {
+  background: #2b6cb0;
+}
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
